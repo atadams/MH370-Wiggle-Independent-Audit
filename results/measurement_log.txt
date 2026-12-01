@@ -1,0 +1,13 @@
+input drone.mp4: SHA-256 matches the archived drone video
+frame   0: wing level 160, sky level 31, wing edge at row 87.91, nose edge at column 257.97
+frame  40: wing level 160, sky level 31, wing edge at row 87.68, nose edge at column 257.40
+frame  80: wing level 160, sky level 31, wing edge at row 86.19, nose edge at column 259.04
+frame 120: wing level 160, sky level 31, wing edge at row 85.88, nose edge at column 259.37
+frame 160: wing level 159, sky level 31, wing edge at row 86.99, nose edge at column 258.38
+frame 200: wing level 160, sky level 31, wing edge at row 85.07, nose edge at column 258.56
+
+240 frames measured -> /Volumes/Barney/Users/aadams/Documents/Codex/2026-12-01/new-chat/remeasured.csv
+up-down (wing edge):    SD 0.942 px; odd frames minus even frames +0.583 px
+left-right (nose edge): SD 0.664 px; odd frames minus even frames -0.037 px
+largest difference from data/measured_shake.csv: wing 0.0000 px, nose 0.0000 px, nose robust 0.0000 px
+measurement PASS (the same as the table in data/ to 0.02 px)

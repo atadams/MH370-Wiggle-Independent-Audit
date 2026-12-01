@@ -1,0 +1,84 @@
+150000 candidates (6 properties x 200 seeds x 25 frequencies x 5 frame rates), each with its x and y part, noise of After Effects CC 12.2.1 (2014)
+   2500 of 150000 candidates, 2 s
+   5000 of 150000 candidates, 4 s
+   7500 of 150000 candidates, 6 s
+   10000 of 150000 candidates, 8 s
+   12500 of 150000 candidates, 10 s
+   15000 of 150000 candidates, 12 s
+   17500 of 150000 candidates, 14 s
+   20000 of 150000 candidates, 16 s
+   22500 of 150000 candidates, 18 s
+   25000 of 150000 candidates, 20 s
+   27500 of 150000 candidates, 22 s
+   30000 of 150000 candidates, 24 s
+   32500 of 150000 candidates, 26 s
+   35000 of 150000 candidates, 29 s
+   37500 of 150000 candidates, 31 s
+   40000 of 150000 candidates, 33 s
+   42500 of 150000 candidates, 35 s
+   45000 of 150000 candidates, 38 s
+   47500 of 150000 candidates, 40 s
+   50000 of 150000 candidates, 42 s
+   52500 of 150000 candidates, 44 s
+   55000 of 150000 candidates, 47 s
+   57500 of 150000 candidates, 49 s
+   60000 of 150000 candidates, 51 s
+   62500 of 150000 candidates, 53 s
+   65000 of 150000 candidates, 55 s
+   67500 of 150000 candidates, 57 s
+   70000 of 150000 candidates, 59 s
+   72500 of 150000 candidates, 62 s
+   75000 of 150000 candidates, 64 s
+   77500 of 150000 candidates, 66 s
+   80000 of 150000 candidates, 68 s
+   82500 of 150000 candidates, 70 s
+   85000 of 150000 candidates, 72 s
+   87500 of 150000 candidates, 74 s
+   90000 of 150000 candidates, 76 s
+   92500 of 150000 candidates, 78 s
+   95000 of 150000 candidates, 81 s
+   97500 of 150000 candidates, 83 s
+   100000 of 150000 candidates, 85 s
+   102500 of 150000 candidates, 87 s
+   105000 of 150000 candidates, 89 s
+   107500 of 150000 candidates, 91 s
+   110000 of 150000 candidates, 93 s
+   112500 of 150000 candidates, 95 s
+   115000 of 150000 candidates, 97 s
+   117500 of 150000 candidates, 99 s
+   120000 of 150000 candidates, 101 s
+   122500 of 150000 candidates, 103 s
+   125000 of 150000 candidates, 105 s
+   127500 of 150000 candidates, 109 s
+   130000 of 150000 candidates, 112 s
+   132500 of 150000 candidates, 115 s
+   135000 of 150000 candidates, 118 s
+   137500 of 150000 candidates, 122 s
+   140000 of 150000 candidates, 125 s
+   142500 of 150000 candidates, 128 s
+   145000 of 150000 candidates, 130 s
+   147500 of 150000 candidates, 132 s
+   150000 of 150000 candidates, 134 s
+done in 134 s -> /Volumes/Barney/Users/aadams/Documents/Codex/2026-12-01/new-chat/repo_full_search.csv
+
+up-down: the best candidates of 300000 (each candidate setting counts twice: its x part and its y part)
+   (the sign of r only says which way the picture moves for a positive value; part = which number of a property with several numbers)
+   r +0.976 | x-rotation  seed   1,  12.0 Hz, 23.976 frames a second, part x, start frame 36
+   r +0.949 | x-rotation  seed   1,  12.0 Hz, 24.000 frames a second, part x, start frame 36
+   r +0.934 | y-rotation  seed   1,  12.0 Hz, 23.976 frames a second, part x, start frame 36
+   r +0.912 | x-rotation  seed   1,  15.0 Hz, 30.000 frames a second, part x, start frame 32
+   r +0.899 | y-rotation  seed   1,  12.0 Hz, 24.000 frames a second, part x, start frame 36
+   relatives of the best (the same frequency for each frame, a seed within 1; they run through the same stretch of the noise
+   or its neighbor): 120 candidates. All 299880 others: median 0.295, largest 0.474
+   PASS: the best candidate is the expected one
+
+left-right: the best candidates of 300000 (each candidate setting counts twice: its x part and its y part)
+   (the sign of r only says which way the picture moves for a positive value; part = which number of a property with several numbers)
+   r -0.912 | y-rotation  seed   2,  13.0 Hz, 23.976 frames a second, part x, start frame 36
+   r -0.890 | x-rotation  seed   2,  13.0 Hz, 23.976 frames a second, part x, start frame 36
+   r -0.870 | zoom        seed   2,  13.0 Hz, 23.976 frames a second, part x, start frame 36
+   r -0.866 | y-rotation  seed   2,  13.0 Hz, 24.000 frames a second, part x, start frame 36
+   r -0.852 | x-rotation  seed   2,  13.0 Hz, 24.000 frames a second, part x, start frame 36
+   relatives of the best (the same frequency for each frame, a seed within 1; they run through the same stretch of the noise
+   or its neighbor): 72 candidates. All 299928 others: median 0.300, largest 0.496
+   PASS: the best candidate is the expected one

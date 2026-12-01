@@ -1,0 +1,92 @@
+{
+  "gradient": {
+    "n": 24582,
+    "bit_equal": 24582,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "permutation": {
+    "n": 8194,
+    "bit_equal": 8194,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "random_uniform_2000": {
+    "n": 20000,
+    "bit_equal": 20000,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "around_grid_boundaries": {
+    "n": 3000,
+    "bit_equal": 3000,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "large_in_signed_range": {
+    "n": 3000,
+    "bit_equal": 3000,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "outside_int32": {
+    "n": 20,
+    "bit_equal": 0,
+    "max_abs": 8.26563260841638e+97,
+    "mean_abs": 5.693068777201338e+97,
+    "rmse": 5.816216230305244e+97,
+    "p99_abs": 8.105010267155693e+97,
+    "over_1e-10": 20
+  },
+  "wiggle_dispatcher_numeric_block": {
+    "n": 19500,
+    "bit_equal": 19500,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "wiggle_dim_0": {
+    "n": 6500,
+    "bit_equal": 6500,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "wiggle_dim_1": {
+    "n": 6500,
+    "bit_equal": 6500,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "wiggle_dim_2": {
+    "n": 6500,
+    "bit_equal": 6500,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "p99_abs": 0.0,
+    "over_1e-10": 0
+  }
+}

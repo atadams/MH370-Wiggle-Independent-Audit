@@ -1,0 +1,2 @@
+# Preserve the exact archived result bytes across checkouts (including CSV CRLF).
+results/** -text
