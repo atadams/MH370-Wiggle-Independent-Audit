@@ -2,11 +2,11 @@
 
 **Independent numerical verification of Mick West's reconstruction of Adobe After Effects 12.2.1x5, and replication of the camera-shake analysis.**
 
-This audit was conducted on December 1, 2026 by Tony Adams using ChatGPT (**GPT-6.2 Sol High**). Its objective was to test whether the historical numerical generator faithfully reproduces Adobe's original code or was influenced by the target IR video. The prompt explicitly required an independent assessment, including counterevidence and limitations.
+Tony Adams directed this audit on December 1, 2026, and an OpenAI agent carried it out. Its objective was to test whether the historical numerical generator faithfully reproduces Adobe's original code or was influenced by the target IR video. The prompt explicitly required an independent assessment, including counterevidence and limitations.
 
 ## Main finding
 
-The original historical Mac executable and West's unmodified Python implementation produced exactly equal results for **26,000 in-range noise samples and 19,500 wiggle-component samples**, with no measured numerical error. Every element of the gradient and permutation tables also matched.
+Adobe’s original noise routine and the arithmetic block of its `wiggle()` dispatcher, run outside After Effects from the historical Mac library `BEE.dylib`, matched West’s unmodified Python implementation exactly for **26,000 in-range noise samples and 19,500 wiggle-component samples**. Every element of the gradient and permutation tables also matched.
 
 | Independent comparison | Values | Exactly equal |
 |---|---:|---:|
@@ -20,6 +20,12 @@ The extreme out-of-range stress test did find discrepancies; the report also ide
 A separate image-registration and parameter-search method recovered the same wiggle parameters. With amplitudes and sampling phase fitted using only the first half, Adobe's original code predicted held-out frame-to-frame edge motion at 24 fps with correlations of 0.993 (vertical) and 0.980 (horizontal).
 
 **This is evidence about the numerical generator and the measured motion, not a conclusion about the authenticity of the entire video.**
+
+## Methods and scope
+
+West’s repository already contained an earlier AI audit. The parameter search and fit were run with West’s reported settings known. This audit measured the same wing and nose edges using a different image-registration method. The second half was held out of this audit’s fit. West had already analyzed those frames.
+
+The numerical test ran Adobe’s noise routine and the arithmetic block of its `wiggle()` dispatcher outside After Effects. The harness supplied the property code, seed, time, and other inputs. See [section 3 of the audit report](docs/AUDIT.md#3-direct-execution-and-independent-numerical-tests).
 
 ## Examine the evidence
 
